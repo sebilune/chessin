@@ -12,7 +12,7 @@
 
 ## Description
 
-Chessin is a 5x5 solo chess capture puzzle game where every move must capture another piece until only one remains on the board. Built with a clean, tactile monochrome interface and progressive difficulty across 64 puzzles.
+Chessin is a 5x5 solo chess capture puzzle game where every move must capture another piece until only one remains on the board. Built with a monochrome interface and progressive difficulty across 64 puzzles.
 
 ## Features
 
