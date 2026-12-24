@@ -12,6 +12,11 @@
     "check": "svelte-check --tsconfig ./tsconfig.app.json && tsc -p tsconfig.node.json",
     "deploy": "bun run build && wrangler pages deploy"
   },
+  "prettier": {
+    "plugins": [
+      "prettier-plugin-svelte"
+    ]
+  },
   "devDependencies": {
     "@inlang/paraglide-js": "^3.2.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
@@ -19,7 +24,8 @@
     "@tsconfig/svelte": "^5.0.8",
     "@types/howler": "^2.2.13",
     "@types/node": "^24.19.2",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-svelte": "^4.2.0",
     "svelte": "^5.57.3",
     "svelte-check": "^4.7.7",
     "tailwind-variants": "^3.3.0",
